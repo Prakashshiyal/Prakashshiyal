@@ -18,9 +18,9 @@ const CONTACT_METHODS: ContactMethod[] = [
   {
     icon: MessageCircle,
     label: 'WhatsApp',
-    value: '+91 9574257463',
+    value: '',
     // wa.me requires digits only — no +, no spaces, no hyphens
-    href: 'https://wa.me/919574257463',
+    href: 'https://wa.me/',
   },
   {
     icon: Linkedin,
